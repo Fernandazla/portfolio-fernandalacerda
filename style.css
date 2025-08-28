@@ -1,0 +1,261 @@
+
+/*
+********* Reset básico********** 
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/*
+********* Estilo geral ********** 
+*/
+body {
+  background-color: #ffe4e4;
+  color: #a13b3b;
+  line-height: 1.6;
+}
+
+.interface{
+    max-width: 1280px;
+    margin: auto;
+}
+
+.flex{
+    display: flex;
+}
+
+/*
+********* Estilo do cabeçalho e menu ********** 
+*/
+header {
+  background: #ff9a9e;
+  color: #fff;
+  padding: 20px 4%;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li{
+    display: inline-block;
+    padding: 0 40px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  display: inline-block;
+  transition: .2s;
+}
+
+nav a:hover {
+  color: #a13b3b;
+  transform: scale(1.2);
+}
+
+/*
+********* Estilo do topo do site ********** 
+*/
+section.topo-do-site{
+padding: 40px 4%;
+}
+
+section.topo-do-site .flex{
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.topo-do-site h1{
+    color: #a13b3b;
+    font-size: 28px;
+    line-height: 10px;
+}
+
+.topo-do-site p{
+    color: #ffffff;
+    margin: 30px 0;
+}
+
+img{
+  width: 500px;
+  border-radius: 10px;
+}
+
+.topo-do-site .img-topo-site img{
+    position: relative;
+    animation: flutuar 2s ease-in-out infinite alternate;
+}
+
+.topo-do-site .txt-topo-site{
+  display: inline-block; 
+  background-color: #ff9a9e;
+  padding: 30px 20px;
+  border-radius: 10px;
+  font-weight: bold; 
+}
+
+@keyframes flutuar{
+     0%{
+        top: 0;
+     }
+     100%{
+        top: 30px;
+     }
+}
+
+/*
+********* Conteúdo ********** 
+*/
+.container {
+  width: 80%;
+  margin: 20px auto;
+}
+
+/*
+********* Estilo do topo do site ********** 
+*/
+section.formacao{
+  border: 2px solid #e86b77; 
+  padding: 25px;           
+  display: inline-block;
+  border-radius: 20px;
+}
+
+/*
+********* Estilo do portfolio ********** 
+*/
+section.portfolio{
+    padding: 80px 4%;
+    box-shadow: 0 0 40px 10px #00000042;
+}
+
+section.portfolio .flex{
+    justify-content: space-around;
+}
+
+
+.img-port{
+    width: 360px;
+    height: 460px;
+    background-size: cover;
+    background-position: 0% 100%;
+    transition: 8s;
+    border-radius: 40px;
+    cursor: pointer;
+    position: relative;
+}
+
+.img-port:hover{
+  background-position: 100% 100%;
+}
+
+.overlay{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #00000069;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10%;
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+  opacity: 0;
+  transition: .5s;
+}
+
+.overlay:hover{
+  opacity: 1;
+}
+
+/*
+********* Estilo do Rodapé ********** 
+*/
+footer {
+  padding: 10px 4%;
+  box-shadow: 0 0 40px 10px #00000042;
+  background: #ff9a9e;
+  color: #fff;
+  margin-top: 10px;
+}
+
+footer .flex{
+  justify-content: space-between;
+}
+
+footer .line-footer{
+  padding: 1px 0;
+}
+
+.borda{
+  border-top: 2px solid #fff;
+}
+
+footer .line-footer p{
+  color: #fff;
+}
+
+footer .line-footer p a{
+  color: #fff;
+  line-height: 50px;
+}
+
+footer .btn-social img {
+      width: 50px;
+      height: 50px;
+      border-radius: 40%;
+      border: none;
+      background-color: #fff;
+      font-size: 20px;
+      cursor: pointer;
+      margin: 0 5px;
+      transition: .2s;
+    }
+
+footer .btn-social:hover {
+      transform: scale(1.1);
+    }
+
+
+
+/*
+********* Formulário ********** 
+*/
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background: #ff9a9e;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e86b77;
+}
